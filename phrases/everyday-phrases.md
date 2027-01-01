@@ -50,3 +50,18 @@
 | Ọ bụ nwanne m nwoke | He is my brother |
 | Ọ bụ nwanne m nwanyị | She is my sister |
 | Anyị bi n'ụlọ a | We live in this house |
+
+## Travel
+
+| Igbo | English |
+| --- | --- |
+| Ebee ka ị na-aga? | Where are you going? |
+| Ana m aga ahịa | I am going to the market |
+| Biko, kwụsị ebe a | Please, stop here |
+| Ego ole ka ọ bụ ruo ebe ahụ? | How much is it to that place? |
+| Ọ dị anya? | Is it far? |
+| Ọ dị nso | It is near |
+| Tụgharịa n'aka nri | Turn right |
+| Tụgharịa n'aka ekpe | Turn left |
+| Gaa n'ihu | Go straight |
+| Achọrọ m ịga ọdụ ụgbọ ala | I want to go to the motor park |
