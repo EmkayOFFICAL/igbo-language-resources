@@ -35,3 +35,18 @@
 | Ọ dị oke ọnụ | It is too expensive |
 | Belata ọnụ ahịa | Reduce the price |
 | Achọrọ m ịzụta nke a | I want to buy this |
+
+## Family
+
+| Igbo | English |
+| --- | --- |
+| Nna m | My father |
+| Nne m | My mother |
+| Nwanne m | My sibling |
+| Di m | My husband |
+| Nwunye m | My wife |
+| Ụmụ m | My children |
+| Ezinụlọ m | My family |
+| Ọ bụ nwanne m nwoke | He is my brother |
+| Ọ bụ nwanne m nwanyị | She is my sister |
+| Anyị bi n'ụlọ a | We live in this house |
