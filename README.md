@@ -20,4 +20,4 @@ MIT — free to use, including commercially, with attribution.
 
 ## Maintainer
 
-Emkay (Chukwuemeka Emmanuel) — native Onitsha Igbo speaker.
+Emkay — native Onitsha Igbo speaker.
